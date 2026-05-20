@@ -1,0 +1,11 @@
+/* MonitoringPage component styles */
+.page-hero { position: relative; background: var(--ph-bg, #f0fdf4); border: 1px solid var(--ph-border, #bbf7d0); border-radius: 16px; padding: 32px 28px 24px 28px; margin-bottom: 32px; box-shadow: 0 2px 12px var(--ph-glow, rgba(56,138,52,0.08)); }
+.ph-eyebrow { color: var(--ph-color, #388a34); font-size: 0.98em; font-weight: 500; display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+.ph-title { font-size: 2.1em; font-weight: 700; margin-bottom: 8px; }
+.ph-sub { color: #64748b; font-size: 1.08em; margin-bottom: 18px; }
+.ph-foot { display: flex; gap: 12px; align-items: center; margin-bottom: 8px; }
+.ph-chip { display: flex; align-items: center; gap: 5px; background: #bbf7d0; color: #388a34; border-radius: 8px; padding: 2px 10px; font-size: 0.95em; }
+.ph-chip-dot { width: 8px; height: 8px; border-radius: 50%; background: #388a34; }
+.monitor-summary { display: flex; gap: 32px; margin-top: 24px; }
+.monitor-stat { background: #fff; border-radius: 10px; padding: 18px 24px; box-shadow: 0 1px 6px rgba(0,0,0,0.04); text-align: center; }
+.monitor-stat div { font-size: 1.1em; }

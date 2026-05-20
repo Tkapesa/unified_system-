@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+venv*/
+.venv*/
+venv312/
+
+# Virtual environments
+/.env
+/.venv
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+
+# IDEs and OS
+.DS_Store
+.vscode/
+*.swp
+
+# Databases
+*.db
+*.sqlite
+conversations.db
+
+# Generated media
+**/generated_images/
+**/generated_videos/
+**/generated_*/
+
+# Logs
+*.log
+
+# Python cache directories
+**/__pycache__/

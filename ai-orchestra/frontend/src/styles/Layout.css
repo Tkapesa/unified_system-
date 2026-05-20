@@ -1,0 +1,18 @@
+/* Layout component styles */
+.vscode-shell { display: flex; height: 100vh; overflow: hidden; }
+.side-panel { width: 200px; background: #111827; color: #e2e8f0; padding: 0 16px; display: flex; flex-direction: column; }
+.side-panel-brand { font-weight: bold; font-size: 1.2em; margin: 24px 0 8px 0; display: flex; align-items: center; }
+.side-panel-brand-dot { width: 10px; height: 10px; background: #0a84ff; border-radius: 50%; margin-right: 8px; }
+.side-panel-header { font-size: 0.95em; color: #64748b; margin-bottom: 8px; }
+.side-nav { display: flex; flex-direction: column; gap: 6px; }
+.nav-icon { margin-right: 8px; vertical-align: middle; }
+.workbench { flex: 1; display: flex; flex-direction: column; background: #0f1929; }
+.topbar { height: 44px; background: #0d1117; border-bottom: 1px solid #1f2d3d; display: flex; align-items: center; padding: 0 24px; }
+.topbar-breadcrumb { color: #64748b; font-size: 0.95em; display: flex; gap: 8px; }
+.editor-tabs { display: flex; background: #131f2e; border-bottom: 1px solid #1f2d3d; }
+.editor-tab { padding: 8px 18px; color: #64748b; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+.editor-tab.active { background: #131f2e; color: #e2e8f0; }
+.editor-tab-dot { width: 7px; height: 7px; background: #0a84ff; border-radius: 50%; margin-right: 6px; }
+.editor-panel { flex: 1; padding: 24px; overflow-y: auto; }
+.status-bar { height: 28px; background: #0a84ff; color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; font-size: 0.95em; }
+.status-bar-right { display: flex; gap: 12px; }
